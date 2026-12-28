@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — DailyFX Rates</title>
+  <meta name="description" content="Learn how DailyFX Rates sources and updates daily USD reference exchange rates.">
+  <link rel="canonical" href="https://dailyfx-rates.pages.dev/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About — DailyFX Rates">
+  <meta property="og:description" content="Learn how DailyFX Rates sources and updates daily USD reference exchange rates.">
+  <meta property="og:url" content="https://dailyfx-rates.pages.dev/about.html">
+  <meta name="theme-color" content="#0F6A4A">
+  <link rel="stylesheet" href="styles.css">
+  <!-- AdSense Head Script: Replace with your publisher script once approved
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+          crossorigin="anonymous"></script>
+  -->
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">FX</span>
+        <span class="brand-name">DailyFX Rates</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+          <a href="index.html" class="nav-link">Rates</a>
+          <a href="about.html" aria-current="page" class="nav-link is-active">About</a>
+          <a href="privacy.html" class="nav-link">Privacy</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="container prose-page">
+      <header class="page-header">
+        <h1>About DailyFX Rates</h1>
+        <p class="page-lead">A fast, distraction-free reference for daily US Dollar exchange rates.</p>
+      </header>
+
+      <section class="prose-section">
+        <h2>What this site does</h2>
+        <p>DailyFX Rates publishes a clean daily snapshot of US Dollar (USD) exchange rates against major and international currencies. Every page is pre-generated as lightweight static HTML and CSS so it loads quickly on mobile networks and older devices without heavy scripts or clutter.</p>
+      </section>
+
+      <section class="prose-section">
+        <h2>Data source and schedule</h2>
+        <p>Exchange rate figures are retrieved from the public <a href="https://frankfurter.dev/" rel="noopener noreferrer">Frankfurter API</a>, which distributes official reference rates published by the European Central Bank (ECB). Our automated workflow rebuilds the site daily at 06:00 UTC.</p>
+        <p>Because the European Central Bank publishes reference rates on European banking days (Monday through Friday, excluding ECB holidays), weekend and holiday builds reflect the most recent published ECB rate date.</p>
+      </section>
+
+      <section class="prose-section">
+        <h2>Methodology</h2>
+        <ul>
+          <li><strong>Direct USD rate:</strong> Displayed as the number of foreign currency units equal to 1.00 USD.</li>
+          <li><strong>Inverse rate:</strong> Calculated as <code>1 / rate</code> so you can immediately check the USD value of a single foreign unit.</li>
+          <li><strong>Precision:</strong> Rates below 100 are rounded to four decimal places; higher-denomination currencies such as JPY, KRW, and IDR are displayed to two decimal places for readability.</li>
+        </ul>
+      </section>
+
+      <section class="prose-section">
+        <h2>Disclaimer</h2>
+        <p>All rates published on DailyFX Rates are provided strictly for informational and reference purposes. They do not constitute financial, investment, tax, or trading advice, and should not be relied upon as guaranteed execution prices for currency transactions.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-note">
+        <p class="footer-brand">DailyFX Rates</p>
+        <p>Reference exchange rates published by the European Central Bank via the <a href="https://frankfurter.dev/" rel="noopener noreferrer">Frankfurter API</a>. Informational use only; not financial advice.</p>
+      </div>
+      <div class="footer-meta">
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="index.html">Rates</a>
+          <a href="about.html">About</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 DailyFX Rates. Last build: 2026-12-28 21:08 UTC.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
